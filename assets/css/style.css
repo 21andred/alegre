@@ -1479,3 +1479,16 @@ body.home-intro.menu-open .site-header { color: var(--ivory); }
   .theme-night .cat-hero .lede, .cat-hero .lede { max-width: none; font-size: clamp(17px, 4.7vw, 21px); line-height: 1.4; margin-top: 16px; }
   .cat-hero::before { background: radial-gradient(ellipse 150% 75% at 0% 100%, rgba(20,17,14,.88) 0%, rgba(20,17,14,.7) 35%, rgba(20,17,14,.35) 60%, rgba(20,17,14,0) 85%), linear-gradient(0deg, rgba(20,17,14,.45) 0%, rgba(20,17,14,0) 55%); }
 }
+
+/* ---------- CUCINA: modulo prenotazione tavolo ---------- */
+.cuc-book__grid { display: grid; grid-template-columns: 1fr; gap: 44px; }
+.cuc-book .title { margin: 0 0 18px; }
+.cuc-book .lede { color: rgba(242,236,226,.82); max-width: 34ch; margin: 0 0 16px; }
+.book-form { grid-template-columns: repeat(3, 1fr); }
+.book-form input[type="time"] { color-scheme: dark; }
+.cuc-book .quote-form .btn--solid { background: var(--wheat); border-color: var(--wheat); color: var(--night); }
+@media (min-width: 961px) {
+  .cuc-book__grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(50px, 7vw, 110px); align-items: start; }
+}
+@media (max-width: 960px) { .book-form { grid-template-columns: 1fr 1fr; } .book-form .field:nth-child(5) { grid-column: 1 / -1; } }
+@media (max-width: 600px) { .book-form { grid-template-columns: 1fr 1fr; gap: 20px 16px; } .book-form .field:nth-child(n+6) { grid-column: 1 / -1; } }

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&family=Patrick+Hand+SC&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=86">
+  <link rel="stylesheet" href="assets/css/style.css?v=87">
 </head>
 <body class="page-cucina theme-cucina">
   <a class="skip-link" href="#main" data-i18n="skip">Vai al contenuto</a>
@@ -31,7 +31,7 @@
           <button type="button" data-lang="it" aria-pressed="true">IT</button>
           <button type="button" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <a class="btn btn--solid" href="index.html#prenota" data-booking><span data-i18n="cta.book">Prenota</span></a>
+        <a class="btn btn--solid" href="#prenota" data-booking><span data-i18n="cta.book">Prenota</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Apri il menu">
           <span></span><span></span>
         </button>
@@ -46,13 +46,13 @@
     <a href="menu.html"><small>04</small><span data-i18n="nav.menu">Menu</span></a>
     <a href="catering.html"><small>05</small><span>Catering</span></a>
     <a href="moysa.html"><small>06</small><span>MOYSA</span></a>
-    <a href="index.html#prenota"><small>07</small><span data-i18n="nav.contact">Contatti</span></a>
+    <a href="#prenota"><small>07</small><span data-i18n="nav.contact">Contatti</span></a>
     <p class="mobile-meta">Via Giacomo Watt 32 · Milano</p>
   </nav>
 
   <div class="book-bar">
     <a class="btn btn--light" href="menu.html"><span data-i18n="nav.menu">Menu</span></a>
-    <a class="btn btn--solid" href="index.html#prenota" data-booking><span data-i18n="cta.book">Prenota</span></a>
+    <a class="btn btn--solid" href="#prenota" data-booking><span data-i18n="cta.book">Prenota</span></a>
   </div>
 
   <main id="main">
@@ -132,8 +132,43 @@
         <h2 class="title reveal" id="cuc-cta-title" data-i18n="cuc.cta.title">La carta completa <em>ti aspetta.</em></h2>
         <div class="booking__ctas reveal">
           <a class="btn btn--accent" href="menu.html"><span data-i18n="cta.fullmenu">Il menu completo</span><i class="arrow"></i></a>
-          <a class="btn btn--light" href="index.html#prenota" data-booking><span data-i18n="cta.bookTable">Prenota un tavolo</span></a>
+          <a class="btn btn--light" href="#prenota" data-booking><span data-i18n="cta.bookTable">Prenota un tavolo</span></a>
         </div>
+      </div>
+    </section>
+
+    <!-- ================= PRENOTA UN TAVOLO (richiesta via Netlify Forms) ================= -->
+    <section class="section bg-navy on-dark cuc-book" id="prenota" aria-labelledby="cuc-book-title">
+      <div class="wrap cuc-book__grid">
+        <div class="cuc-book__intro reveal">
+          <p class="label"><span data-i18n="tb.label">Prenotazioni</span></p>
+          <h2 class="title" id="cuc-book-title" data-i18n="tb.title">Prenota <em>il tuo tavolo.</em></h2>
+          <p class="lede" data-i18n="tb.lead">Scegli giorno, ora e quante persone siete. Ti ricontattiamo per confermare la prenotazione.</p>
+          <span class="todo" data-i18n="todo.tb">Tempi di conferma e orari di servizio da definire</span>
+        </div>
+        <form class="quote-form book-form reveal" data-delay="1" name="prenotazione" method="POST" action="/grazie.html?t=tavolo" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="prenotazione">
+          <p class="hp"><label>Non compilare: <input name="bot-field"></label></p>
+          <div class="field"><label for="b-date" data-i18n="f.date">Data</label><input id="b-date" name="data" type="date" required></div>
+          <div class="field"><label for="b-time" data-i18n="tb.time">Ora</label><input id="b-time" name="ora" type="time" step="900" required></div>
+          <div class="field">
+            <label for="b-guests" data-i18n="tb.guests">Persone</label>
+            <select id="b-guests" name="persone" required>
+              <option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option>
+              <option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option>
+              <option value="Più di 8" data-i18n="tb.more">Più di 8</option>
+            </select>
+          </div>
+          <div class="field"><label for="b-name" data-i18n="f.name">Nome e cognome</label><input id="b-name" name="nome" required autocomplete="name"></div>
+          <div class="field"><label for="b-phone" data-i18n="f.phone">Telefono</label><input id="b-phone" name="telefono" type="tel" required autocomplete="tel"></div>
+          <div class="field"><label for="b-email">Email</label><input id="b-email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field field--wide"><label for="b-msg" data-i18n="tb.msg">Note (allergie, occasioni speciali, richieste)</label><textarea id="b-msg" name="note" rows="3"></textarea></div>
+          <div class="field field--wide">
+            <label class="check"><input type="checkbox" name="privacy" required> <span data-i18n="f.privacy">Acconsento al trattamento dei dati per ricevere una risposta alla mia richiesta.</span></label>
+            <span class="todo" data-i18n="todo.privacy">Collegare l'informativa privacy</span>
+          </div>
+          <div class="field field--wide"><button class="btn btn--solid" type="submit"><span data-i18n="tb.send">Richiedi il tavolo</span><i class="arrow"></i></button></div>
+        </form>
       </div>
     </section>
   </main>
@@ -170,6 +205,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=86"></script>
+  <script src="assets/js/main.js?v=87"></script>
 </body>
 </html>
