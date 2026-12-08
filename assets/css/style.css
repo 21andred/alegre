@@ -1535,3 +1535,4 @@ body.home-intro.menu-open .site-header { color: var(--ivory); }
   .book-form > .field--half { grid-column: auto; }
 }
 @media (min-width: 761px) { .booking .info-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1101px) { .client-grid--logos { grid-template-columns: repeat(6, 1fr); } .client-grid--logos .client-logo { width: calc(var(--w, 70%) * 1.12); } }
