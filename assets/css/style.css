@@ -1492,3 +1492,11 @@ body.home-intro.menu-open .site-header { color: var(--ivory); }
 }
 @media (max-width: 960px) { .book-form { grid-template-columns: 1fr 1fr; } .book-form .field:nth-child(5) { grid-column: 1 / -1; } }
 @media (max-width: 600px) { .book-form { grid-template-columns: 1fr 1fr; gap: 20px 16px; } .book-form .field:nth-child(n+6) { grid-column: 1 / -1; } }
+
+/* ---------- MENU: barra con più sezioni (colazione + juices) ---------- */
+@media (min-width: 961px) {
+  .menu-tabs { gap: clamp(12px, 1.3vw, 22px); min-width: 0; flex: 1 1 auto; }
+  .menu-tabs a { letter-spacing: .14em; white-space: nowrap; font-size: 14px; }
+  .menu-filters { flex: 0 0 auto; }
+  .menu-filters .filter { white-space: nowrap; }
+}

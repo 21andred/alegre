@@ -1,6 +1,6 @@
 /*
  * ALEGRE — Dati del menu (Menu inverno 2026)
- * Trascritti dal PDF "MENU_INVERNO_2026_NUOVO". Per aggiornare il menu basta modificare questo file.
+ * Trascritti dal PDF "MENU_INVERNO_2026_NUOVO" e dalla carta colazione (foto). Per aggiornare il menu basta modificare questo file.
  * Campi: name, desc, price (€), all (allergeni 1–14), sg (senza glutine), sl (senza lattosio),
  * frozen (materia prima surgelata, asterisco in carta).
  * Indicazioni SG/SL e allergeni riportati fedelmente dalla carta.
@@ -65,6 +65,141 @@ window.ALEGRE_MENU = {
     }
   },
   "sections": [
+    {
+      "id": "colazione",
+      "title": {
+        "it": "Colazione",
+        "en": "Breakfast"
+      },
+      "note": {
+        "it": "Dalle 9:00 alle 11:30.",
+        "en": "From 9:00 to 11:30 am."
+      },
+      "items": [
+        {
+          "name": "Cereali",
+          "desc": "Con latte vaccino o vegetale",
+          "price": 3.5,
+          "all": [
+            1,
+            7
+          ]
+        },
+        {
+          "name": "Yogurt, granola e frutti di bosco",
+          "price": 7,
+          "all": [
+            1,
+            7
+          ]
+        },
+        {
+          "name": "Uova di cascina strapazzate",
+          "desc": "Con crostone di pane di segale",
+          "price": 12,
+          "all": [
+            1,
+            3,
+            7,
+            8
+          ]
+        },
+        {
+          "name": "Toast di prosciutto e formaggio",
+          "price": 9,
+          "all": [
+            1,
+            3,
+            7
+          ]
+        },
+        {
+          "name": "La nostra omelette",
+          "desc": "Uova - parmigiano - prosciutto cotto e zucchine",
+          "price": 12,
+          "all": [
+            3,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juices",
+      "title": {
+        "it": "Juices",
+        "en": "Juices"
+      },
+      "note": {
+        "it": "Succhi e frullati, 250 ml.",
+        "en": "Juices and smoothies, 250 ml."
+      },
+      "items": [
+        {
+          "name": "Juice lovers",
+          "desc": "Spremuta mela - carota - zenzero - limone",
+          "price": 5
+        },
+        {
+          "name": "Forever young",
+          "desc": "Spremuta di mela - melagrana - frutti rossi",
+          "price": 5
+        },
+        {
+          "name": "Evergreen",
+          "desc": "Spremuta di arancia bionda",
+          "price": 5
+        },
+        {
+          "name": "Happy days",
+          "desc": "Frullato di mela - fragola - banana",
+          "price": 5
+        },
+        {
+          "name": "Sunset passion",
+          "desc": "Spremuta di mango passion - mela",
+          "price": 5
+        },
+        {
+          "name": "Boost your day",
+          "desc": "Limonata - zenzero - scorza d'arancia",
+          "price": 5
+        },
+        {
+          "name": "Healthy mojito",
+          "desc": "Spremuta di mela - limone - menta",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "id": "shots",
+      "title": {
+        "it": "Juice shots",
+        "en": "Juice shots"
+      },
+      "note": {
+        "it": "Shot da 125 ml.",
+        "en": "125 ml shots."
+      },
+      "items": [
+        {
+          "name": "Ginger shield",
+          "desc": "Mela - arancia - ananas - zenzero - lime - curcuma",
+          "price": 3
+        },
+        {
+          "name": "Immunity power",
+          "desc": "Mela - lampone - rapa - peperoncino",
+          "price": 3
+        },
+        {
+          "name": "Spirulina effect",
+          "desc": "Mela - frutto della passione - yuzu - spirulina blu",
+          "price": 3
+        }
+      ]
+    },
     {
       "id": "antipasti",
       "title": {
