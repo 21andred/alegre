@@ -1490,8 +1490,6 @@ body.home-intro.menu-open .site-header { color: var(--ivory); }
 @media (min-width: 961px) {
   .cuc-book__grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(50px, 7vw, 110px); align-items: start; }
 }
-@media (max-width: 960px) { .book-form { grid-template-columns: 1fr 1fr; } .book-form .field:nth-child(5) { grid-column: 1 / -1; } }
-@media (max-width: 600px) { .book-form { grid-template-columns: 1fr 1fr; gap: 20px 16px; } .book-form .field:nth-child(n+6) { grid-column: 1 / -1; } }
 
 /* ---------- MENU: barra con più sezioni (colazione + juices) ---------- */
 @media (min-width: 961px) {
@@ -1499,4 +1497,40 @@ body.home-intro.menu-open .site-header { color: var(--ivory); }
   .menu-tabs a { letter-spacing: .14em; white-space: nowrap; font-size: 14px; }
   .menu-filters { flex: 0 0 auto; }
   .menu-filters .filter { white-space: nowrap; }
+}
+
+/* ---------- MENU: orari e formule ---------- */
+.menu-hours { padding: 0 0 clamp(50px, 6vw, 90px); position: relative; z-index: 1; }
+.menu-hours__grid { display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 0; margin-top: 26px; border-top: 1px solid var(--night); }
+.hours-card { padding: 28px clamp(18px, 2vw, 32px) 30px 0; }
+.hours-card + .hours-card { padding-left: clamp(18px, 2vw, 32px); border-left: 1px solid var(--line); }
+.hours-card__time { font-family: var(--hand); font-size: 14px; letter-spacing: .2em; text-transform: uppercase; color: var(--sand); }
+.hours-card h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 2.4vw, 38px); line-height: 1.05; margin: 10px 0 12px; }
+.hours-card p { margin: 0; color: var(--muted); line-height: 1.6; }
+.hours-formulas { list-style: none; margin: 14px 0 22px; padding: 0; }
+.hours-formulas li { padding: 10px 0 10px 26px; border-top: 1px solid var(--line); position: relative; line-height: 1.5; }
+.hours-formulas li::before { content: ""; position: absolute; left: 0; top: 21px; width: 14px; height: 1px; background: var(--sand); }
+.hours-formulas strong { font-weight: 600; display: block; }
+.hours-formulas span { color: var(--muted); }
+@media (max-width: 960px) {
+  .menu-hours__grid { grid-template-columns: 1fr; }
+  .hours-card, .hours-card + .hours-card { padding: 24px 0; border-left: 0; border-bottom: 1px solid var(--line); }
+}
+
+/* ---------- CUCINA: prenotazione con servizio ed eventi ---------- */
+.book-hours { list-style: none; margin: 24px 0 18px; padding: 0; border-top: 1px solid rgba(242,236,226,.2); max-width: 40ch; }
+.book-hours li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(242,236,226,.2); font-size: 15px; }
+.book-hours strong { font-weight: 600; color: var(--ivory); }
+.book-hours span { color: rgba(242,236,226,.72); text-align: right; }
+.book-event { border: 1px solid rgba(214,184,138,.45); padding: 20px 22px 18px; margin: 0; min-width: 0; gap: 12px; }
+.book-event[hidden] { display: none; }
+.book-event__note { margin: 0 0 6px; color: var(--wheat); font-size: 14px; line-height: 1.5; }
+.book-event__label { font-family: var(--hand); font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--wheat); margin-top: 6px; }
+.quote-form .formula { display: flex; gap: 12px; align-items: flex-start; font-family: var(--sans); font-size: 15px; letter-spacing: 0; text-transform: none; color: rgba(242,236,226,.85); cursor: pointer; }
+.formula input { margin-top: 5px; accent-color: var(--wheat); }
+.formula strong { color: var(--ivory); font-weight: 600; margin-right: 6px; }
+@media (max-width: 960px) {
+  .book-form { grid-template-columns: 1fr 1fr; gap: 20px 16px; }
+  .book-form > .field { grid-column: 1 / -1; }
+  .book-form > .field--half { grid-column: auto; }
 }

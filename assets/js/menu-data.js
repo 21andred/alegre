@@ -67,9 +67,13 @@ window.ALEGRE_MENU = {
   "sections": [
     {
       "id": "colazione",
-      "title": {
+      "tab": {
         "it": "Colazione",
         "en": "Breakfast"
+      },
+      "title": {
+        "it": "Colazione internazionale",
+        "en": "International breakfast"
       },
       "note": {
         "it": "Dalle 9:00 alle 11:30.",

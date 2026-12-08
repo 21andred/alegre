@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&family=Patrick+Hand+SC&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=90">
+  <link rel="stylesheet" href="assets/css/style.css?v=92">
 </head>
 <body class="page-menu">
   <a class="skip-link" href="#main" data-i18n="skip">Vai al contenuto</a>
@@ -33,7 +33,7 @@
           <button type="button" data-lang="it" aria-pressed="true">IT</button>
           <button type="button" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <a class="btn btn--solid" href="index.html#prenota" data-booking><span data-i18n="cta.book">Prenota</span></a>
+        <a class="btn btn--solid" href="cucina.html#prenota" data-booking><span data-i18n="cta.book">Prenota</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Apri il menu">
           <span></span><span></span>
         </button>
@@ -54,7 +54,7 @@
 
   <div class="book-bar is-visible">
     <a class="btn btn--light" href="index.html"><span>Home</span></a>
-    <a class="btn btn--solid" href="index.html#prenota" data-booking><span data-i18n="cta.book">Prenota</span></a>
+    <a class="btn btn--solid" href="cucina.html#prenota" data-booking><span data-i18n="cta.book">Prenota</span></a>
   </div>
 
   <main id="main">
@@ -72,6 +72,37 @@
             <img src="assets/img/menu-carta.jpg" alt="La carta di Alegre aperta: «Welcome to the fine dining», con «fine» cancellato e corretto a mano in «fun»" width="1440" height="1920">
           </picture>
         </figure>
+      </div>
+    </section>
+
+
+    <!-- Orari e formule (dati forniti dal cliente) -->
+    <section class="menu-hours" aria-labelledby="hours-title">
+      <div class="wrap">
+        <p class="label"><span data-i18n="hours.label">Orari e formule</span></p>
+        <h2 class="sr-only" id="hours-title" data-i18n="hours.label">Orari e formule</h2>
+        <div class="menu-hours__grid">
+          <article class="hours-card">
+            <span class="hours-card__time">09:00 – 11:30</span>
+            <h3 data-i18n="moments.breakfast">Colazione internazionale</h3>
+            <p data-i18n="hours.breakfast">Uova di cascina, omelette, yogurt e granola, succhi e juice shot.</p>
+          </article>
+          <article class="hours-card">
+            <span class="hours-card__time" data-i18n="moments.lunch.time">Dalle 12:00</span>
+            <h3 data-i18n="moments.lunch">Pranzo</h3>
+            <p data-i18n="hours.lunch">Prenotazioni ogni 15 minuti.</p>
+          </article>
+          <article class="hours-card hours-card--event">
+            <span class="hours-card__time" data-i18n="hours.event.time">Solo gruppi · min. 15 persone</span>
+            <h3 data-i18n="hours.event">Cene ed eventi privati</h3>
+            <p data-i18n="hours.event.body">Le cene non sono aperte al pubblico: sono riservate a chi organizza un evento, come lauree ed eventi aziendali. Due formule:</p>
+            <ul class="hours-formulas">
+              <li><strong data-i18n="tb.f1">Cena + serata</strong> <span data-i18n="tb.f1.d">Menu placé al tavolo, nello spazio del ristorante.</span></li>
+              <li><strong data-i18n="tb.f2">Standing al MOYSA Club</strong> <span data-i18n="tb.f2.d">Finger food al piano di sopra, per esempio con DJ set.</span></li>
+            </ul>
+            <a class="btn btn--solid" href="cucina.html?servizio=evento#prenota"><span data-i18n="hours.cta">Organizza un evento</span><i class="arrow"></i></a>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -129,7 +160,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/menu-data.js?v=90"></script>
-  <script src="assets/js/main.js?v=90"></script>
+  <script src="assets/js/menu-data.js?v=92"></script>
+  <script src="assets/js/main.js?v=92"></script>
 </body>
 </html>

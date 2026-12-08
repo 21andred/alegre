@@ -26,13 +26,13 @@
       "my.foot1": "Ristorante · Club",
       "my.scene.label": "Al piano di sopra",
       "my.scene.title": "Sotto si cena. <em>Sopra, la serata continua.</em>",
-      "my.scene.body": "Al piano terra c'è Alegre. Al piano di sopra c'è il club di <span class=\"moysa-word\">MOYSA</span>: un altro locale, un'altra atmosfera, senza dover cambiare indirizzo. Basta una rampa di scale per passare dal dessert al primo drink.",
+      "my.scene.body": "Al piano terra c'è Alegre. Al piano di sopra c'è il <span class=\"moysa-word\">MOYSA</span> Club: un altro spazio, un'altra atmosfera, senza dover cambiare indirizzo. Basta una rampa di scale per passare dal dessert al primo drink.",
       "my.floors.title": "I due piani",
       "my.f1.n": "Primo piano",
       "my.f1": "Mixology, musica e DJ set, tra le sale e il giardino interno.",
       "my.f0.n": "Piano terra",
       "my.f0.t": "Ristorante",
-      "my.f0": "Il fun dining: pranzo, aperitivo e cena.",
+      "my.f0": "Il fun dining: colazione internazionale, pranzo e cene per gruppi.",
       "my.hub.label": "Music hub",
       "my.hub.title": "Dove nasce <em>la musica.</em>",
       "cat.corp.label": "Per le aziende",
@@ -77,10 +77,33 @@
       "cat.q.label": "Preventivo",
       "cat.q.title": "Raccontaci <em>il tuo evento.</em>",
       "cat.q.body": "Ti rispondiamo con una proposta su misura.",
+      "tb.service": "Servizio",
+      "tb.s.breakfast": "Colazione internazionale (9:00 – 11:30)",
+      "tb.s.lunch": "Pranzo (dalle 12:00)",
+      "tb.s.event": "Cena o evento privato (gruppi, min. 15 persone)",
+      "tb.event.note": "Le cene non sono aperte al pubblico: sono riservate a eventi privati per gruppi da almeno 15 persone.",
+      "tb.etype": "Tipo di evento",
+      "tb.e.grad": "Laurea",
+      "tb.e.corp": "Evento aziendale",
+      "tb.e.other": "Altra occasione privata",
+      "tb.formula": "Formula",
+      "tb.f1": "Cena + serata",
+      "tb.f1.d": "Menu placé al tavolo, nello spazio del ristorante.",
+      "tb.f2": "Standing al MOYSA Club",
+      "tb.f2.d": "Finger food al piano di sopra, per esempio con DJ set.",
+      "tb.h.lunch": "Dalle 12:00, prenotazioni ogni 15 minuti",
+      "tb.h.event": "Solo gruppi privati, min. 15 persone",
+      "hours.label": "Orari e formule",
+      "hours.breakfast": "Uova di cascina, omelette, yogurt e granola, succhi e juice shot.",
+      "hours.lunch": "Prenotazioni ogni 15 minuti.",
+      "hours.event.time": "Solo gruppi · min. 15 persone",
+      "hours.event": "Cene ed eventi privati",
+      "hours.event.body": "Le cene non sono aperte al pubblico: sono riservate a chi organizza un evento, come lauree ed eventi aziendali. Due formule:",
+      "hours.cta": "Organizza un evento",
       "tb.label": "Prenotazioni",
       "tb.title": "Prenota <em>il tuo tavolo.</em>",
-      "tb.lead": "Scegli giorno, ora e quante persone siete. Ti ricontattiamo per confermare la prenotazione.",
-      "todo.tb": "Tempi di conferma e orari di servizio da definire",
+      "tb.lead": "Colazione internazionale, pranzo o un evento privato per il tuo gruppo. Ti ricontattiamo per confermare la prenotazione.",
+      "todo.tb": "Giorni di apertura e tempi di conferma da definire",
       "tb.time": "Ora",
       "tb.guests": "Persone",
       "tb.more": "Più di 8",
@@ -143,15 +166,15 @@
       "spaces.lead": "Ogni ambiente ha il suo ritmo. Scegli il tuo, o lasciati portare dalla serata.",
       "space.r.t": "Il Ristorante",
       "space.r": "Un ambiente sereno ma elevato, dove è nato il nostro concetto di cucina. Luce morbida, legno e una parete di spighe che accompagna la cena.",
-      "space.r.note": "Pranzo e cena",
+      "space.r.note": "Colazione · Pranzo · Cene di gruppo",
       "space.r.title": "Dove è nato <em>il Fun Dining.</em>",
       "space.r2": "Al centro del tavolo arrivano tanti piatti piccoli da condividere: si assaggia, si passa, si ordina ancora.",
       "space.d.t": "Il Dehor",
       "space.d": "La terrazza dove natura e tecnologia si incontrano. Il bancone è stampato in 3D con materiali recuperati: un dettaglio che racconta il nostro modo di guardare alla sostenibilità.",
-      "space.d.note": "Aperitivo all'aperto",
+      "space.d.note": "All'aria aperta",
       "space.d.title": "Natura e tecnologia, <em>all'aperto.</em>",
-      "space.c.t": "Il Club",
-      "space.c": "Al piano di sopra c'è il club di MOYSA: mixology, musica e le nostre tapas, tra le sale e i giardini. La serata continua senza cambiare indirizzo.",
+      "space.c.t": "MOYSA Club",
+      "space.c": "Al piano di sopra c'è il MOYSA Club: mixology, musica e il nostro finger food, tra le sale e i giardini. La serata continua senza cambiare indirizzo.",
       "space.c.note": "Club privato",
       "space.c.title": "Quando la cena <em>diventa serata.</em>",
 
@@ -171,20 +194,24 @@
 
       "moments.label": "I momenti",
       "moments.title": "Dal giorno <em>alla sera.</em>",
-      "moments.lunch.time": "Mezzogiorno", "moments.lunch": "Pranzo",
-      "moments.lunch.body": "Piatti piccoli da condividere, insalatone e portate per una pausa che vale il viaggio.",
+      "moments.breakfast.time": "09:00 – 11:30",
+      "moments.breakfast": "Colazione internazionale",
+      "moments.breakfast.body": "Uova di cascina, omelette, yogurt e granola, toast, succhi e juice shot: per cominciare bene la giornata.",
+      "info.hours": "Colazione 9:00 – 11:30 · Pranzo dalle 12:00 · Cena solo per gruppi (min. 15 persone)",
+      "moments.lunch.time": "Dalle 12:00", "moments.lunch": "Pranzo",
+      "moments.lunch.body": "Piatti piccoli da condividere, insalatone e portate per una pausa che vale il viaggio. Prenotazioni ogni 15 minuti.",
       "moments.aperitivo.time": "Al tramonto",
       "moments.aperitivo.body": "In dehor, quando la città rallenta: un cocktail, qualcosa da assaggiare, la musica giusta.",
-      "moments.dinner.time": "La sera", "moments.dinner": "Cena",
-      "moments.dinner.body": "Il fun dining al completo, dal primo assaggio all'ultimo dolce. E poi, magari, il club.",
+      "moments.dinner.time": "Solo su prenotazione", "moments.dinner": "Cene ed eventi",
+      "moments.dinner.body": "Le cene non sono aperte al pubblico: solo eventi privati su prenotazione, per gruppi da almeno 15 persone (lauree, eventi aziendali e altre occasioni). Due formule: cena e serata al tavolo in sala, oppure standing al MOYSA Club con finger food e, per esempio, un DJ set.",
 
       "book.title": "Il tuo tavolo <em>ti aspetta.</em>",
       "book.lead": "Prenota online in pochi secondi, oppure scrivici per eventi e serate private.",
       "info.where": "Dove", "info.when": "Quando", "info.contact": "Contatti",
-      "info.directions": "Indicazioni", "info.services": "Pranzo · Aperitivo · Cena",
+      "info.directions": "Indicazioni", "info.services": "Colazione internazionale · Pranzo · Cene ed eventi per gruppi",
       "footer.explore": "Esplora", "footer.inside": "dentro MOYSA",
 
-      "todo.club": "Modalità di accesso al club da confermare",
+      "todo.club": "Modalità di accesso al MOYSA Club da confermare",
       "todo.bio": "Biografia e ruolo da validare con lo chef",
       "todo.hours": "Orari e servizi attivi da confermare",
       "todo.hoursShort": "Orari da inserire",
@@ -214,13 +241,13 @@
       "my.foot1": "Restaurant · Club",
       "my.scene.label": "Upstairs",
       "my.scene.title": "Dinner downstairs. <em>Upstairs, the night goes on.</em>",
-      "my.scene.body": "Alegre is on the ground floor. Upstairs is the <span class=\"moysa-word\">MOYSA</span> club: another venue, another atmosphere, without changing address. One flight of stairs takes you from dessert to the first drink.",
+      "my.scene.body": "Alegre is on the ground floor. Upstairs is the <span class=\"moysa-word\">MOYSA</span> Club: another space, another atmosphere, without changing address. One flight of stairs takes you from dessert to the first drink.",
       "my.floors.title": "The two floors",
       "my.f1.n": "First floor",
       "my.f1": "Mixology, music and DJ sets, across the rooms and the inner garden.",
       "my.f0.n": "Ground floor",
       "my.f0.t": "Restaurant",
-      "my.f0": "Fun dining: lunch, aperitivo and dinner.",
+      "my.f0": "Fun dining: international breakfast, lunch and group dinners.",
       "my.hub.label": "Music hub",
       "my.hub.title": "Where music <em>is made.</em>",
       "cat.corp.label": "For companies",
@@ -265,10 +292,33 @@
       "cat.q.label": "Quote",
       "cat.q.title": "Tell us <em>about your event.</em>",
       "cat.q.body": "We'll reply with a tailor-made proposal.",
+      "tb.service": "Service",
+      "tb.s.breakfast": "International breakfast (9:00 – 11:30)",
+      "tb.s.lunch": "Lunch (from 12:00)",
+      "tb.s.event": "Dinner or private event (groups, min. 15 guests)",
+      "tb.event.note": "Dinners are not open to the public: they are reserved for private events for groups of at least 15.",
+      "tb.etype": "Type of event",
+      "tb.e.grad": "Graduation",
+      "tb.e.corp": "Corporate event",
+      "tb.e.other": "Other private occasion",
+      "tb.formula": "Format",
+      "tb.f1": "Dinner + party",
+      "tb.f1.d": "Plated menu at the table, in the restaurant.",
+      "tb.f2": "Standing at the MOYSA Club",
+      "tb.f2.d": "Finger food upstairs, for example with a DJ set.",
+      "tb.h.lunch": "From 12:00, bookings every 15 minutes",
+      "tb.h.event": "Private groups only, min. 15 guests",
+      "hours.label": "Hours and formats",
+      "hours.breakfast": "Farm eggs, omelette, yogurt and granola, juices and juice shots.",
+      "hours.lunch": "Bookings every 15 minutes.",
+      "hours.event.time": "Groups only · min. 15 guests",
+      "hours.event": "Private dinners & events",
+      "hours.event.body": "Dinners are not open to the public: they are reserved for people organising an event, such as graduations and corporate events. Two formats:",
+      "hours.cta": "Plan an event",
       "tb.label": "Reservations",
       "tb.title": "Book <em>your table.</em>",
-      "tb.lead": "Choose the day, time and number of guests. We'll get back to you to confirm your booking.",
-      "todo.tb": "Confirmation times and service hours TBC",
+      "tb.lead": "International breakfast, lunch or a private event for your group. We'll get back to you to confirm your booking.",
+      "todo.tb": "Opening days and confirmation times TBC",
       "tb.time": "Time",
       "tb.guests": "Guests",
       "tb.more": "More than 8",
@@ -331,15 +381,15 @@
       "spaces.lead": "Every room has its own rhythm. Pick yours, or let the evening take you.",
       "space.r.t": "The Restaurant",
       "space.r": "A serene yet elevated room, where our way of cooking was born. Soft light, wood and a wall of wheat that sets the mood for dinner.",
-      "space.r.note": "Lunch and dinner",
+      "space.r.note": "Breakfast · Lunch · Group dinners",
       "space.r.title": "Where Fun Dining <em>was born.</em>",
       "space.r2": "Lots of small plates land in the middle of the table, to share: you taste, pass them around, order again.",
       "space.d.t": "The Terrace",
       "space.d": "Where nature and technology meet. The bar counter is 3D-printed from reclaimed materials, a detail that speaks to how we think about sustainability.",
-      "space.d.note": "Open-air aperitivo",
+      "space.d.note": "Open air",
       "space.d.title": "Nature and technology, <em>open air.</em>",
-      "space.c.t": "The Club",
-      "space.c": "Upstairs is the MOYSA club: mixology, music and our tapas, across the rooms and gardens. The night goes on without changing address.",
+      "space.c.t": "MOYSA Club",
+      "space.c": "Upstairs is the MOYSA Club: mixology, music and our finger food, across the rooms and gardens. The night goes on without changing address.",
       "space.c.note": "Private club",
       "space.c.title": "When dinner <em>becomes the night.</em>",
 
@@ -359,20 +409,24 @@
 
       "moments.label": "Moments",
       "moments.title": "From day <em>to night.</em>",
-      "moments.lunch.time": "Midday", "moments.lunch": "Lunch",
-      "moments.lunch.body": "Small plates to share, big salads and dishes that make a lunch break worth the trip.",
+      "moments.breakfast.time": "09:00 – 11:30",
+      "moments.breakfast": "International breakfast",
+      "moments.breakfast.body": "Farm eggs, omelette, yogurt and granola, toasties, juices and juice shots: the right way to start the day.",
+      "info.hours": "Breakfast 9:00 – 11:30 · Lunch from 12:00 · Dinner for groups only (min. 15 guests)",
+      "moments.lunch.time": "From 12:00", "moments.lunch": "Lunch",
+      "moments.lunch.body": "Small plates to share, big salads and dishes that make a lunch break worth the trip. Bookings every 15 minutes.",
       "moments.aperitivo.time": "At sunset",
       "moments.aperitivo.body": "On the terrace as the city slows down: a cocktail, something to nibble, the right music.",
-      "moments.dinner.time": "Evening", "moments.dinner": "Dinner",
-      "moments.dinner.body": "The full fun dining experience, from the first bite to the last dessert. And then, perhaps, the club.",
+      "moments.dinner.time": "By reservation only", "moments.dinner": "Dinners & events",
+      "moments.dinner.body": "Dinners are not open to the public: private events only, by reservation, for groups of at least 15 (graduations, corporate events and other occasions). Two formats: seated dinner and party in the dining room, or standing at the MOYSA Club with finger food and, for example, a DJ set.",
 
       "book.title": "Your table <em>is waiting.</em>",
       "book.lead": "Book online in seconds, or get in touch for events and private evenings.",
       "info.where": "Where", "info.when": "When", "info.contact": "Contact",
-      "info.directions": "Directions", "info.services": "Lunch · Aperitivo · Dinner",
+      "info.directions": "Directions", "info.services": "International breakfast · Lunch · Group dinners & events",
       "footer.explore": "Explore", "footer.inside": "inside MOYSA",
 
-      "todo.club": "Club access to be confirmed",
+      "todo.club": "MOYSA Club access to be confirmed",
       "todo.bio": "Bio and title to be approved by the chef",
       "todo.hours": "Opening hours and services to be confirmed",
       "todo.hoursShort": "Opening hours TBC",
@@ -466,6 +520,31 @@
       a.href = BOOKING_URL; a.target = "_blank"; a.rel = "noopener";
     });
   }
+
+
+  /* ---------- Modulo prenotazione: servizio, orari ed eventi privati ---------- */
+  (function () {
+    var form = document.querySelector(".book-form");
+    if (!form) return;
+    var svc = form.querySelector("#b-service"), time = form.querySelector("#b-time"),
+        guests = form.querySelector("#b-guests"), ev = form.querySelector(".book-event");
+    var q = new URLSearchParams(location.search).get("servizio");
+    if (q === "evento") svc.value = "Cena / evento privato";
+    else if (q === "colazione") svc.value = "Colazione internazionale";
+    function sync() {
+      var v = svc.value, isEv = v === "Cena / evento privato";
+      if (v === "Colazione internazionale") { time.min = "09:00"; time.max = "11:30"; }
+      else if (v === "Pranzo") { time.min = "12:00"; time.removeAttribute("max"); }
+      else { time.removeAttribute("min"); time.removeAttribute("max"); }
+      guests.min = isEv ? 15 : 1;
+      if (isEv && (+guests.value || 0) < 15) guests.value = 15;
+      if (!isEv && +guests.value >= 15) guests.value = 2;
+      ev.hidden = !isEv;
+      ev.querySelectorAll("input, select").forEach(function (el) { el.disabled = !isEv; });
+    }
+    svc.addEventListener("change", sync);
+    sync();
+  })();
 
   /* ---------- Luce calda che segue il cursore (hero) ---------- */
   var glow = document.querySelector(".hero__glow");
@@ -846,7 +925,7 @@
     if (!root || !data) return;
 
     tabs.innerHTML = data.sections.map(function (s) {
-      return '<a href="#' + s.id + '">' + esc(s.title[lang]) + "</a>";
+      return '<a href="#' + s.id + '">' + esc((s.tab || s.title)[lang]) + "</a>";
     }).join("");
 
     var html = "";

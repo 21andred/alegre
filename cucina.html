@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&family=Patrick+Hand+SC&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=90">
+  <link rel="stylesheet" href="assets/css/style.css?v=92">
 </head>
 <body class="page-cucina theme-cucina">
   <a class="skip-link" href="#main" data-i18n="skip">Vai al contenuto</a>
@@ -143,22 +143,45 @@
         <div class="cuc-book__intro reveal">
           <p class="label"><span data-i18n="tb.label">Prenotazioni</span></p>
           <h2 class="title" id="cuc-book-title" data-i18n="tb.title">Prenota <em>il tuo tavolo.</em></h2>
-          <p class="lede" data-i18n="tb.lead">Scegli giorno, ora e quante persone siete. Ti ricontattiamo per confermare la prenotazione.</p>
-          <span class="todo" data-i18n="todo.tb">Tempi di conferma e orari di servizio da definire</span>
+          <p class="lede" data-i18n="tb.lead">Colazione internazionale, pranzo o un evento privato per il tuo gruppo. Ti ricontattiamo per confermare la prenotazione.</p>
+          <ul class="book-hours">
+            <li><strong data-i18n="moments.breakfast">Colazione internazionale</strong> <span>9:00 – 11:30</span></li>
+            <li><strong data-i18n="moments.lunch">Pranzo</strong> <span data-i18n="tb.h.lunch">Dalle 12:00, prenotazioni ogni 15 minuti</span></li>
+            <li><strong data-i18n="moments.dinner">Cene ed eventi</strong> <span data-i18n="tb.h.event">Solo gruppi privati, min. 15 persone</span></li>
+          </ul>
+          <span class="todo" data-i18n="todo.tb">Giorni di apertura e tempi di conferma da definire</span>
         </div>
         <form class="quote-form book-form reveal" data-delay="1" name="prenotazione" method="POST" action="/grazie.html?t=tavolo" data-netlify="true" netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="prenotazione">
           <p class="hp"><label>Non compilare: <input name="bot-field"></label></p>
-          <div class="field"><label for="b-date" data-i18n="f.date">Data</label><input id="b-date" name="data" type="date" required></div>
-          <div class="field"><label for="b-time" data-i18n="tb.time">Ora</label><input id="b-time" name="ora" type="time" step="900" required></div>
-          <div class="field">
-            <label for="b-guests" data-i18n="tb.guests">Persone</label>
-            <select id="b-guests" name="persone" required>
-              <option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option>
-              <option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option>
-              <option value="Più di 8" data-i18n="tb.more">Più di 8</option>
+          <div class="field field--wide">
+            <label for="b-service" data-i18n="tb.service">Servizio</label>
+            <select id="b-service" name="servizio" required>
+              <option value="Colazione internazionale" data-i18n="tb.s.breakfast">Colazione internazionale (9:00 – 11:30)</option>
+              <option value="Pranzo" selected data-i18n="tb.s.lunch">Pranzo (dalle 12:00)</option>
+              <option value="Cena / evento privato" data-i18n="tb.s.event">Cena o evento privato (gruppi, min. 15 persone)</option>
             </select>
           </div>
+          <div class="field field--half"><label for="b-date" data-i18n="f.date">Data</label><input id="b-date" name="data" type="date" required></div>
+          <div class="field field--half"><label for="b-time" data-i18n="tb.time">Ora</label><input id="b-time" name="ora" type="time" step="900" min="12:00" required></div>
+          <div class="field"><label for="b-guests" data-i18n="tb.guests">Persone</label><input id="b-guests" name="persone" type="number" min="1" value="2" inputmode="numeric" required></div>
+          <!-- Solo per cene ed eventi privati -->
+          <fieldset class="field field--wide book-event" hidden>
+            <p class="book-event__note" data-i18n="tb.event.note">Le cene non sono aperte al pubblico: sono riservate a eventi privati per gruppi da almeno 15 persone.</p>
+            <div class="book-event__row">
+              <div class="field">
+                <label for="b-etype" data-i18n="tb.etype">Tipo di evento</label>
+                <select id="b-etype" name="tipo_evento" disabled>
+                  <option value="Laurea" data-i18n="tb.e.grad">Laurea</option>
+                  <option value="Evento aziendale" data-i18n="tb.e.corp">Evento aziendale</option>
+                  <option value="Altra occasione privata" data-i18n="tb.e.other">Altra occasione privata</option>
+                </select>
+              </div>
+            </div>
+            <span class="book-event__label" data-i18n="tb.formula">Formula</span>
+            <label class="formula"><input type="radio" name="formula" value="Cena + serata (menu placé in sala)" disabled required checked> <span><strong data-i18n="tb.f1">Cena + serata</strong> <span data-i18n="tb.f1.d">Menu placé al tavolo, nello spazio del ristorante.</span></span></label>
+            <label class="formula"><input type="radio" name="formula" value="Standing al MOYSA Club (finger food)" disabled required> <span><strong data-i18n="tb.f2">Standing al MOYSA Club</strong> <span data-i18n="tb.f2.d">Finger food al piano di sopra, per esempio con DJ set.</span></span></label>
+          </fieldset>
           <div class="field"><label for="b-name" data-i18n="f.name">Nome e cognome</label><input id="b-name" name="nome" required autocomplete="name"></div>
           <div class="field"><label for="b-phone" data-i18n="f.phone">Telefono</label><input id="b-phone" name="telefono" type="tel" required autocomplete="tel"></div>
           <div class="field"><label for="b-email">Email</label><input id="b-email" name="email" type="email" required autocomplete="email"></div>
@@ -205,6 +228,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=90"></script>
+  <script src="assets/js/main.js?v=92"></script>
 </body>
 </html>
