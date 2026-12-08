@@ -88,7 +88,7 @@
       "tb.e.other": "Altra occasione privata",
       "tb.formula": "Formula",
       "tb.f1": "Cena + serata",
-      "tb.f1.d": "Menu placé al tavolo, nello spazio del ristorante.",
+      "tb.f1.d": "Cena placé, servita al tavolo nello spazio del ristorante.",
       "tb.f2": "Standing al MOYSA Club",
       "tb.f2.d": "Finger food e DJ set al piano di sopra.",
       "tb.h.lunch": "Dalle 12:00, prenotazioni ogni 15 minuti",
@@ -168,7 +168,7 @@
       "space.r": "Un ambiente sereno ma elevato, dove è nato il nostro concetto di cucina. Luce morbida, legno e una parete di spighe che accompagna la cena.",
       "space.r.note": "Colazione · Pranzo · Cene di gruppo",
       "space.r.title": "Dove è nato <em>il Fun Dining.</em>",
-      "space.r2": "Al centro del tavolo arrivano tanti piatti piccoli da condividere: si assaggia, si passa, si ordina ancora.",
+      "space.r2": "Di giorno colazione e pranzo; la sera la sala si apre solo per eventi privati, con una cena placé servita al tavolo.",
       "space.d.t": "Il Dehor",
       "space.d": "La terrazza dove natura e tecnologia si incontrano. Il bancone è stampato in 3D con materiali recuperati: un dettaglio che racconta il nostro modo di guardare alla sostenibilità.",
       "space.d.note": "All'aria aperta",
@@ -180,7 +180,7 @@
 
       "food.label": "La cucina",
       "food.title": "Creatività <em>in ogni piatto.</em>",
-      "food.lead": "Un viaggio senza confini: culture diverse, combinazioni inattese, una visione riconoscibile. Piatti piccoli da condividere e portate da gustare con calma.",
+      "food.lead": "Un viaggio senza confini: culture diverse, combinazioni inattese, una visione riconoscibile.",
       "cat.piccoli": "Piatti piccoli", "cat.grandi": "Piatti grandi", "cat.dolci": "Dolci",
 
       "chef.label": "Lo chef",
@@ -203,7 +203,7 @@
       "moments.aperitivo.time": "Al tramonto",
       "moments.aperitivo.body": "In dehor, quando la città rallenta: un cocktail, qualcosa da assaggiare, la musica giusta.",
       "moments.dinner.time": "Solo su prenotazione", "moments.dinner": "Cene ed eventi",
-      "moments.dinner.body": "La sera Alegre è riservata agli eventi privati, per gruppi da almeno 15 persone: lauree, eventi aziendali e altre occasioni. Due formule: cena e serata al tavolo in sala, oppure standing al MOYSA Club con finger food e DJ set.",
+      "moments.dinner.body": "La sera Alegre è riservata agli eventi privati, per gruppi da almeno 15 persone: lauree, eventi aziendali e altre occasioni. Due formule: cena placé servita al tavolo in sala, seguita dalla serata, oppure standing al MOYSA Club con finger food e DJ set.",
 
       "book.title": "Il tuo tavolo <em>ti aspetta.</em>",
       "book.lead": "Prenota online in pochi secondi, oppure scrivici per eventi e serate private.",
@@ -219,7 +219,7 @@
 
       "menu.label": "La carta",
       "menu.title": "Il <em>menu.</em>",
-      "menu.lead": "Tanti piatti piccoli da condividere al centro del tavolo, oppure una portata grande tutta per te. Le regole, qui, le scegli tu.",
+      "menu.lead": "Dalla colazione internazionale al pranzo: la carta di Alegre, tra culture diverse e combinazioni inattese.",
       "filter.sg": "Senza glutine", "filter.sl": "Senza lattosio",
       "menu.empty": "Nessun piatto corrisponde ai filtri selezionati.",
       "menu.allergens": "Allergeni",
@@ -303,7 +303,7 @@
       "tb.e.other": "Other private occasion",
       "tb.formula": "Format",
       "tb.f1": "Dinner + party",
-      "tb.f1.d": "Plated menu at the table, in the restaurant.",
+      "tb.f1.d": "Plated dinner, served at the table in the restaurant.",
       "tb.f2": "Standing at the MOYSA Club",
       "tb.f2.d": "Finger food and a DJ set upstairs.",
       "tb.h.lunch": "From 12:00, bookings every 15 minutes",
@@ -383,7 +383,7 @@
       "space.r": "A serene yet elevated room, where our way of cooking was born. Soft light, wood and a wall of wheat that sets the mood for dinner.",
       "space.r.note": "Breakfast · Lunch · Group dinners",
       "space.r.title": "Where Fun Dining <em>was born.</em>",
-      "space.r2": "Lots of small plates land in the middle of the table, to share: you taste, pass them around, order again.",
+      "space.r2": "Breakfast and lunch by day; in the evening the dining room opens only for private events, with a plated dinner served at the table.",
       "space.d.t": "The Terrace",
       "space.d": "Where nature and technology meet. The bar counter is 3D-printed from reclaimed materials, a detail that speaks to how we think about sustainability.",
       "space.d.note": "Open air",
@@ -395,7 +395,7 @@
 
       "food.label": "The food",
       "food.title": "Creativity <em>on every plate.</em>",
-      "food.lead": "A journey without borders: different cultures, unexpected combinations, one distinctive vision. Small plates to share and larger dishes to savour.",
+      "food.lead": "A journey without borders: different cultures, unexpected combinations, one distinctive vision.",
       "cat.piccoli": "Small plates", "cat.grandi": "Large plates", "cat.dolci": "Desserts",
 
       "chef.label": "The chef",
@@ -418,7 +418,7 @@
       "moments.aperitivo.time": "At sunset",
       "moments.aperitivo.body": "On the terrace as the city slows down: a cocktail, something to nibble, the right music.",
       "moments.dinner.time": "By reservation only", "moments.dinner": "Dinners & events",
-      "moments.dinner.body": "In the evening Alegre is reserved for private events, for groups of at least 15: graduations, corporate events and other occasions. Two formats: seated dinner and party in the dining room, or standing at the MOYSA Club with finger food and a DJ set.",
+      "moments.dinner.body": "In the evening Alegre is reserved for private events, for groups of at least 15: graduations, corporate events and other occasions. Two formats: a plated dinner served at the table in the dining room, followed by the party, or standing at the MOYSA Club with finger food and a DJ set.",
 
       "book.title": "Your table <em>is waiting.</em>",
       "book.lead": "Book online in seconds, or get in touch for events and private evenings.",
@@ -434,7 +434,7 @@
 
       "menu.label": "The menu",
       "menu.title": "The <em>menu.</em>",
-      "menu.lead": "Lots of small plates to share in the middle of the table, or one large dish all to yourself. Here, you make the rules.",
+      "menu.lead": "From international breakfast to lunch: Alegre's menu, across different cultures and unexpected combinations.",
       "filter.sg": "Gluten free", "filter.sl": "Lactose free",
       "menu.empty": "No dishes match the selected filters.",
       "menu.allergens": "Allergens",
