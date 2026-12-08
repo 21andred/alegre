@@ -1534,3 +1534,4 @@ body.home-intro.menu-open .site-header { color: var(--ivory); }
   .book-form > .field { grid-column: 1 / -1; }
   .book-form > .field--half { grid-column: auto; }
 }
+@media (min-width: 761px) { .booking .info-grid { grid-template-columns: repeat(2, 1fr); } }
