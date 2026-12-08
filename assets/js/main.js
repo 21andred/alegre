@@ -102,7 +102,7 @@
       "hours.cta": "Organizza un evento",
       "tb.label": "Prenotazioni",
       "tb.title": "Prenota <em>il tuo tavolo.</em>",
-      "tb.lead": "Colazione internazionale, pranzo o un evento privato per il tuo gruppo. Ti ricontattiamo per confermare la prenotazione.",
+      "tb.lead": "Un pranzo o un evento privato per il tuo gruppo. Ti ricontattiamo per confermare la prenotazione.",
       "todo.tb": "Giorni di apertura e tempi di conferma da definire",
       "tb.time": "Ora",
       "tb.guests": "Persone",
@@ -317,7 +317,7 @@
       "hours.cta": "Plan an event",
       "tb.label": "Reservations",
       "tb.title": "Book <em>your table.</em>",
-      "tb.lead": "International breakfast, lunch or a private event for your group. We'll get back to you to confirm your booking.",
+      "tb.lead": "Lunch or a private event for your group. We'll get back to you to confirm your booking.",
       "todo.tb": "Opening days and confirmation times TBC",
       "tb.time": "Time",
       "tb.guests": "Guests",
@@ -530,11 +530,9 @@
         guests = form.querySelector("#b-guests"), ev = form.querySelector(".book-event");
     var q = new URLSearchParams(location.search).get("servizio");
     if (q === "evento") svc.value = "Cena / evento privato";
-    else if (q === "colazione") svc.value = "Colazione internazionale";
     function sync() {
       var v = svc.value, isEv = v === "Cena / evento privato";
-      if (v === "Colazione internazionale") { time.min = "09:00"; time.max = "11:30"; }
-      else if (v === "Pranzo") { time.min = "12:00"; time.removeAttribute("max"); }
+      if (v === "Pranzo") { time.min = "12:00"; time.removeAttribute("max"); }
       else { time.removeAttribute("min"); time.removeAttribute("max"); }
       guests.min = isEv ? 15 : 1;
       if (isEv && (+guests.value || 0) < 15) guests.value = 15;
