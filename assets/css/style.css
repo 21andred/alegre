@@ -4,6 +4,11 @@
    (il pennello del logo, la scrittura a mano della carta).
    ========================================================= */
 
+/* Avenir Next LT Pro (licenza del cliente) */
+@font-face { font-family: "Avenir Next LT Pro"; src: url("../fonts/avenir-next-regular.woff2") format("woff2"); font-weight: 100 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Avenir Next LT Pro"; src: url("../fonts/avenir-next-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Avenir Next LT Pro"; src: url("../fonts/avenir-next-bold.woff2") format("woff2"); font-weight: 600 900; font-style: normal; font-display: swap; }
+
 :root {
   /* Palette: SEI colori, presi da logo e spazi. Tutto il sito usa solo questi
      (più le loro trasparenze). */
@@ -31,7 +36,7 @@
      Cormorant   -> family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500
      Bodoni Moda -> family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700 */
   --serif: "Instrument Serif", Georgia, serif;
-  --sans: "Avenir Next", "Avenir Next LT Pro", "Avenir", "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Avenir Next LT Pro", "Avenir Next", "Avenir", system-ui, -apple-system, "Segoe UI", sans-serif;
   --hand: "Patrick Hand SC", "Patrick Hand", "Comic Neue", cursive;
 
   --gutter: clamp(20px, 5vw, 80px);
