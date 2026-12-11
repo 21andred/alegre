@@ -5,9 +5,9 @@
    ========================================================= */
 
 /* Avenir Next LT Pro (licenza del cliente) */
-@font-face { font-family: "Avenir Next LT Pro"; src: url("../fonts/avenir-next-regular.woff2") format("woff2"); font-weight: 100 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Avenir Next LT Pro"; src: url("../fonts/avenir-next-regular.woff2") format("woff2"); font-weight: 100 600; font-style: normal; font-display: swap; }
 @font-face { font-family: "Avenir Next LT Pro"; src: url("../fonts/avenir-next-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
-@font-face { font-family: "Avenir Next LT Pro"; src: url("../fonts/avenir-next-bold.woff2") format("woff2"); font-weight: 600 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Avenir Next LT Pro"; src: url("../fonts/avenir-next-bold.woff2") format("woff2"); font-weight: 700 900; font-style: normal; font-display: swap; }
 
 :root {
   /* Palette: SEI colori, presi da logo e spazi. Tutto il sito usa solo questi
